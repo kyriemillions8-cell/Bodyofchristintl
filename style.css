@@ -1,0 +1,165 @@
+
+/* BODY OF CHRIST INTERNATIONAL - GRACE EMBASSY */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#080d1c;
+    color:white;
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+    background:rgba(8,13,28,0.85);
+    backdrop-filter:blur(15px);
+}
+
+nav{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav h2{
+    font-size:1.4rem;
+    color:#d4af37;
+}
+
+nav p{
+    font-size:.9rem;
+    color:#ddd;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:120px 20px 60px;
+    background:
+    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.8)),
+    url("assets/images/hero.jpg");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:3.5rem;
+    margin-bottom:10px;
+}
+
+.hero h2{
+    color:#d4af37;
+    font-size:2rem;
+}
+
+.hero p{
+    max-width:650px;
+    margin:20px auto;
+    color:#ddd;
+}
+
+.hero a{
+    display:inline-block;
+    padding:14px 30px;
+    border-radius:30px;
+    background:#d4af37;
+    color:#111;
+    font-weight:700;
+}
+
+section{
+    padding:80px 20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.countdown{
+    text-align:center;
+}
+
+.timer{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.timer div{
+    background:rgba(255,255,255,.08);
+    padding:25px;
+    border-radius:15px;
+    min-width:120px;
+}
+
+.timer h1{
+    color:#d4af37;
+    font-size:2.5rem;
+}
+
+.verse{
+    text-align:center;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+}
+
+.verse h3{
+    color:#d4af37;
+}
+
+blockquote{
+    font-size:1.5rem;
+    margin:20px;
+    font-style:italic;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#050914;
+    color:#aaa;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.2rem;
+}
+
+.hero h2{
+    font-size:1.5rem;
+}
+
+nav{
+    flex-direction:column;
+    gap:10px;
+}
+
+.timer div{
+    min-width:90px;
+}
+
+}
